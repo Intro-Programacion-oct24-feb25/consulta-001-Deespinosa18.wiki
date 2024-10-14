@@ -11,9 +11,7 @@
 
 2.  Cuales son los usos de docker:
  Facilitación de ambientes, ya sea ambientes de: test, productivos o pre-productivos.
-
  Facilitación del deploy en temas de simplificación y procesos de despliegue en diferentes entornos virtuales.
-
  Aislamiento en tema de que cada contenedor se ejecuta en un entorno aislado, permitiendo ejecutar varias versiones de la misma aplicación en un mismo 
  servidor sin tener inconvenientes. 
 
