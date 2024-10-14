@@ -1,5 +1,5 @@
 ## Entornos de virtualización para pruebas y desarrollo – Docker.
-1.  Primeramente que es un Docker?.
+1.  Primeramente que es un Docker?
   Es una tecnología de código abierto la cual nos permite armar, empaquetar, aislar y desplegar aplicaciones mediante la utilización de contenedores, para así agilizar el proceso de hacer que una aplicación pase de un entorno de test a un entorno productivo. En palabras simples un agente el cual nos permite la utilización de un sistema multiplataforma mediante el traspaso de un conjunto de datos necesarios para así poder ejecutar una aplicación en cualquier maquina o equipo.
 
 ![image](https://github.com/user-attachments/assets/2b689029-e16c-4b0b-90a0-d2941cae1c49)
